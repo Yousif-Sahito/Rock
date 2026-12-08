@@ -8,18 +8,18 @@
 </head>
 <body>
     <h1>Rock-Paper-Scissors</h1>
-    <div class="choices" >
-        <div class="choice" id="rock">
+    <section class="choices" aria-label="Choose your move">
+        <button class="choice" id="rock" type="button" aria-label="Choose rock">
             <img src="./images/rock.png" alt="">
-        </div>
-        <div class="choice" id="paper">
+        </button>
+        <button class="choice" id="paper" type="button" aria-label="Choose paper">
             <img src="./images/paper.png" alt="">
-        </div>
-        <div class="choice" id="scissors">
+        </button>
+        <button class="choice" id="scissors" type="button" aria-label="Choose scissors">
             <img src="./images/scissors.png" alt="">
-        </div>
-    </div>
-    <div class="score-board">
+        </button>
+    </section>
+    <section class="score-board" aria-label="Scores">
         <div class="score">
             <p id="user-score">0</p>
             <p>User</p>
@@ -27,10 +27,10 @@
         <div class="score">
             <p id="comp-score">0</p>
             <p>Comp</p>
-        </div> 
-    </div>
+        </div>
+    </section>
     <div class="msg-container">
-        <p id="msg">Play your move</p>
+        <p id="msg" role="status" aria-live="polite" aria-atomic="true">Play your move</p>
     </div>
     <script src="Rock.js"></script>
 </body>
